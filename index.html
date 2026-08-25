@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>资源序号命名</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <main>
+        <h1>资源序号命名</h1>
+        <p class="hint">启动后，把对象手动拖入 Illustrator 的“资源导出”面板。</p>
+
+        <div class="grid">
+            <label for="start">起始序号</label>
+            <input id="start" type="number" value="1" step="1">
+
+            <label for="step">递增步长</label>
+            <input id="step" type="number" value="1" min="1" step="1">
+
+            <label for="digits">补零位数</label>
+            <input id="digits" type="number" value="0" min="0" max="12" step="1">
+
+            <label for="prefix">前缀</label>
+            <input id="prefix" type="text" value="">
+
+            <label for="suffix">后缀</label>
+            <input id="suffix" type="text" value="">
+        </div>
+
+        <div class="preview">下一个名称：<strong id="preview">1</strong></div>
+
+        <div class="buttons">
+            <button id="toggleButton" class="primary">开始自动命名</button>
+        </div>
+
+        <div class="secondary-actions">
+            <button id="continueButton">继续编号</button>
+            <button id="batchButton">批量重命名所有资源</button>
+        </div>
+
+        <p id="status" class="status">尚未启动</p>
+        <p class="note">配置会自动保存。自动命名不会修改启动前已有资源；批量重命名仅在确认后执行。</p>
+    </main>
+    <script src="./js/main.js"></script>
+</body>
+</html>
